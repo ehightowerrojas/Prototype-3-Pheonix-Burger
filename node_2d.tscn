@@ -16,10 +16,6 @@
 [ext_resource type="Texture2D" uid="uid://cjlc3liern4sy" path="res://assets/enemyCannon.png" id="11_d2bti"]
 [ext_resource type="Script" uid="uid://b1xekb28p4roi" path="res://scripts/cannon_pillar.gd" id="13_ta5nu"]
 [ext_resource type="Texture2D" uid="uid://8cyesybn0nsb" path="res://assets/controls.png" id="14_nr8wp"]
-<<<<<<< HEAD
-=======
-[ext_resource type="Script" path="res://scripts/enemy_pod_launcher.gd" id="15_podlauncher"]
->>>>>>> parent of edebd9c (Merge branch 'ZandersBranch')
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_p1f1a"]
 size = Vector2(12, 50)
@@ -350,12 +346,6 @@ position = Vector2(-14, 197)
 scale = Vector2(2, 2)
 texture = ExtResource("14_nr8wp")
 
-<<<<<<< HEAD
-=======
-[node name="EnemyPodLauncher" type="Node2D" parent="."]
-script = ExtResource("15_podlauncher")
-
->>>>>>> parent of edebd9c (Merge branch 'ZandersBranch')
 [connection signal="fired" from="Main Cannons/CannonHead" to="SmallCannons/SmallCannonHead" method="_on_cannon_head_fired"]
 [connection signal="fired" from="Main Cannons/CannonHead2" to="SmallCannons/SmallCannonHead2" method="_on_cannon_head_fired"]
 [connection signal="fired" from="Main Cannons/CannonHead3" to="SmallCannons/SmallCannonHead3" method="_on_cannon_head_fired"]
