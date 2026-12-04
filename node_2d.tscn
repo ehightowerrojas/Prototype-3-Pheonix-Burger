@@ -19,25 +19,25 @@
 [ext_resource type="Script" uid="uid://c6wj23vco181e" path="res://scripts/pressure_plates.gd" id="18_k73cj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rlr0d"]
-size = Vector2(12, 22)
+size = Vector2(12, 21)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yt8ht"]
 size = Vector2(188, 6)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ycapl"]
-size = Vector2(72, 20)
+size = Vector2(72, 22)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1x1m1"]
-size = Vector2(38, 20)
+size = Vector2(38, 21.875)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5tqrp"]
-size = Vector2(80, 20)
+size = Vector2(80, 22)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_isc56"]
-size = Vector2(160, 20)
+size = Vector2(160, 22)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bdsi0"]
-size = Vector2(188, 20)
+size = Vector2(188, 22)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sj6lw"]
 size = Vector2(6, 244)
@@ -267,7 +267,7 @@ scale = Vector2(2, 2)
 texture = ExtResource("6_kdubu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Chef Player" unique_id=1246441512]
-position = Vector2(0, -1)
+position = Vector2(0, -1.5)
 shape = SubResource("RectangleShape2D_rlr0d")
 
 [node name="Floors" type="StaticBody2D" parent="." unique_id=1593992514]
@@ -278,31 +278,31 @@ position = Vector2(100, 165)
 shape = SubResource("RectangleShape2D_yt8ht")
 
 [node name="MidBottomFloorLeft" type="CollisionShape2D" parent="Floors" unique_id=14023756]
-position = Vector2(56, 128)
+position = Vector2(56, 129)
 shape = SubResource("RectangleShape2D_ycapl")
 
 [node name="MidBottomFloorRight" type="CollisionShape2D" parent="Floors" unique_id=90528122]
-position = Vector2(144, 128)
+position = Vector2(144, 129)
 shape = SubResource("RectangleShape2D_ycapl")
 
 [node name="MiddleFloorLeft" type="CollisionShape2D" parent="Floors" unique_id=964766418]
-position = Vector2(25, 84)
+position = Vector2(25, 84.9375)
 shape = SubResource("RectangleShape2D_1x1m1")
 
 [node name="MiddleFloorRight" type="CollisionShape2D" parent="Floors" unique_id=195713713]
-position = Vector2(175, 84)
+position = Vector2(175, 84.875)
 shape = SubResource("RectangleShape2D_1x1m1")
 
 [node name="MiddleFloorMiddle" type="CollisionShape2D" parent="Floors" unique_id=1708716884]
-position = Vector2(100, 84)
+position = Vector2(100, 85)
 shape = SubResource("RectangleShape2D_5tqrp")
 
 [node name="TopFloor" type="CollisionShape2D" parent="Floors" unique_id=124214833]
-position = Vector2(100, 40)
+position = Vector2(100, 41)
 shape = SubResource("RectangleShape2D_isc56")
 
 [node name="Roof" type="CollisionShape2D" parent="Floors" unique_id=1709183541]
-position = Vector2(100, -4)
+position = Vector2(100, -3)
 shape = SubResource("RectangleShape2D_bdsi0")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1641956616]
