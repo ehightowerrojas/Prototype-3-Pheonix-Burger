@@ -34,6 +34,9 @@ func move_pillar():
 	frame = current_stage
 	is_moving = false
 	
+	if (current_stage == 4):
+		reset_pillar()
+	
 func reset_pillar():
 	fullyLoaded.emit()
 	is_moving = true
@@ -45,3 +48,22 @@ func reset_pillar():
 		tween.tween_property(self, "position:y", position.y + move_amount, move_speed/2)
 		await tween.finished
 	is_moving = false
+
+func _on_plate_stepped_on(plate: Variant) -> void:
+	print("we're having some collision")
+	print(current_stage)
+	if plate.is_in_group("TopGuns"):
+		if (is_moving == false && current_stage == 3):
+			move_pillar()
+	elif plate.is_in_group("TopMidGuns"):
+		if (is_moving == false && current_stage == 2):
+			move_pillar()
+	elif plate.is_in_group("LowMidGuns"):
+		if (is_moving == false && current_stage == 1):
+			move_pillar()
+	elif plate.is_in_group("BottomGuns"):
+		if (is_moving == false && current_stage == 0):
+			move_pillar()
+		
+	else:
+		pass

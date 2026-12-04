@@ -17,6 +17,7 @@
 [ext_resource type="Script" uid="uid://b1xekb28p4roi" path="res://scripts/cannon_pillar.gd" id="13_ta5nu"]
 [ext_resource type="Texture2D" uid="uid://8cyesybn0nsb" path="res://assets/controls.png" id="14_nr8wp"]
 [ext_resource type="Script" uid="uid://oxkrnwmm37p5" path="res://scripts/enemy_pod_launcher.gd" id="15_podlauncher"]
+[ext_resource type="Script" uid="uid://c6wj23vco181e" path="res://scripts/pressure_plates.gd" id="18_k73cj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_p1f1a"]
 size = Vector2(12, 50)
@@ -266,7 +267,7 @@ texture = ExtResource("11_d2bti")
 position = Vector2(28, 164)
 scale = Vector2(2, 2)
 
-[node name="CannonPillar" type="Sprite2D" parent="CannonPillars" unique_id=1751004995]
+[node name="CannonPillarA" type="Sprite2D" parent="CannonPillars" unique_id=1751004995]
 z_index = 9
 texture = ExtResource("7_d21ai")
 hframes = 5
@@ -274,7 +275,7 @@ region_enabled = true
 region_rect = Rect2(0, 0, 50, 90)
 script = ExtResource("13_ta5nu")
 
-[node name="CannonPillar2" type="Sprite2D" parent="CannonPillars" unique_id=2040975013]
+[node name="CannonPillarB" type="Sprite2D" parent="CannonPillars" unique_id=2040975013]
 z_index = 9
 position = Vector2(24, -22)
 texture = ExtResource("7_d21ai")
@@ -284,7 +285,7 @@ region_rect = Rect2(0, 0, 50, 90)
 script = ExtResource("13_ta5nu")
 starting_stage = 1
 
-[node name="CannonPillar3" type="Sprite2D" parent="CannonPillars" unique_id=229018456]
+[node name="CannonPillarC" type="Sprite2D" parent="CannonPillars" unique_id=229018456]
 z_index = 9
 position = Vector2(48, -22)
 texture = ExtResource("7_d21ai")
@@ -294,7 +295,7 @@ region_rect = Rect2(0, 0, 50, 90)
 script = ExtResource("13_ta5nu")
 starting_stage = 1
 
-[node name="CannonPillar4" type="Sprite2D" parent="CannonPillars" unique_id=1509276028]
+[node name="CannonPillarD" type="Sprite2D" parent="CannonPillars" unique_id=1509276028]
 z_index = 9
 position = Vector2(72, 0)
 texture = ExtResource("7_d21ai")
@@ -303,7 +304,7 @@ region_enabled = true
 region_rect = Rect2(0, 0, 50, 90)
 script = ExtResource("13_ta5nu")
 
-[node name="Chef Player" type="CharacterBody2D" parent="." unique_id=1942207854]
+[node name="Chef Player" type="CharacterBody2D" parent="." unique_id=1942207854 groups=["player"]]
 position = Vector2(100, 190)
 script = ExtResource("7_ir8iy")
 
@@ -356,95 +357,123 @@ script = ExtResource("15_podlauncher")
 [node name="Pressureplates" type="Node2D" parent="." unique_id=2032504467]
 position = Vector2(237, 102)
 
-[node name="Plate1" type="Area2D" parent="Pressureplates" unique_id=508116734]
-position = Vector2(-209, 96)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/Plate1" unique_id=792832432]
-shape = SubResource("RectangleShape2D_lqb7u")
-
-[node name="Plate2" type="Area2D" parent="Pressureplates" unique_id=759123934]
-position = Vector2(-161, 96)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/Plate2" unique_id=1223350246]
-shape = SubResource("RectangleShape2D_lqb7u")
-
-[node name="Plate3" type="Area2D" parent="Pressureplates" unique_id=1451257742]
-position = Vector2(-113, 96)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/Plate3" unique_id=884542458]
-shape = SubResource("RectangleShape2D_lqb7u")
-
-[node name="Plate4" type="Area2D" parent="Pressureplates" unique_id=1666536684]
-position = Vector2(-65, 96)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/Plate4" unique_id=1071877]
-shape = SubResource("RectangleShape2D_lqb7u")
-
-[node name="Plate5" type="Area2D" parent="Pressureplates" unique_id=1963415086]
-position = Vector2(-65, 140)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/Plate5" unique_id=1076460035]
-shape = SubResource("RectangleShape2D_lqb7u")
-
-[node name="Plate6" type="Area2D" parent="Pressureplates" unique_id=1022565178]
-position = Vector2(-209, 140)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/Plate6" unique_id=2079377092]
-shape = SubResource("RectangleShape2D_lqb7u")
-
-[node name="Plate7" type="Area2D" parent="Pressureplates" unique_id=1657465350]
-position = Vector2(-209, 52)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/Plate7" unique_id=695926657]
-shape = SubResource("RectangleShape2D_lqb7u")
-
-[node name="Plate8" type="Area2D" parent="Pressureplates" unique_id=1487067648]
-position = Vector2(-161, 52)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/Plate8" unique_id=1481757319]
-shape = SubResource("RectangleShape2D_lqb7u")
-
-[node name="Plate9" type="Area2D" parent="Pressureplates" unique_id=116325082]
-position = Vector2(-113, 52)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/Plate9" unique_id=276102397]
-shape = SubResource("RectangleShape2D_lqb7u")
-
-[node name="Plate10" type="Area2D" parent="Pressureplates" unique_id=958117049]
-position = Vector2(-65, 52)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/Plate10" unique_id=124714018]
-shape = SubResource("RectangleShape2D_lqb7u")
-
-[node name="Plate11" type="Area2D" parent="Pressureplates" unique_id=1338975103]
-position = Vector2(-65, 8)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/Plate11" unique_id=271530106]
-shape = SubResource("RectangleShape2D_lqb7u")
-
-[node name="Plate12" type="Area2D" parent="Pressureplates" unique_id=414735005]
-position = Vector2(-113, 8)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/Plate12" unique_id=289353786]
-shape = SubResource("RectangleShape2D_lqb7u")
-
-[node name="Plate13" type="Area2D" parent="Pressureplates" unique_id=1970950236]
-position = Vector2(-161, 8)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/Plate13" unique_id=901433546]
-shape = SubResource("RectangleShape2D_lqb7u")
-
-[node name="Plate14" type="Area2D" parent="Pressureplates" unique_id=982251715]
+[node name="PlateA1" type="Area2D" parent="Pressureplates" unique_id=982251715 groups=["TopGuns"]]
 position = Vector2(-209, 8)
+script = ExtResource("18_k73cj")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/Plate14" unique_id=195820972]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateA1" unique_id=195820972]
+shape = SubResource("RectangleShape2D_lqb7u")
+
+[node name="PlateA2" type="Area2D" parent="Pressureplates" unique_id=1657465350 groups=["TopMidGuns"]]
+position = Vector2(-209, 52)
+script = ExtResource("18_k73cj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateA2" unique_id=695926657]
+shape = SubResource("RectangleShape2D_lqb7u")
+
+[node name="PlateA3" type="Area2D" parent="Pressureplates" unique_id=508116734 groups=["LowMidGuns"]]
+position = Vector2(-209, 96)
+script = ExtResource("18_k73cj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateA3" unique_id=792832432]
+shape = SubResource("RectangleShape2D_lqb7u")
+
+[node name="PlateA4" type="Area2D" parent="Pressureplates" unique_id=1022565178 groups=["BottomGuns"]]
+position = Vector2(-209, 140)
+script = ExtResource("18_k73cj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateA4" unique_id=2079377092]
+shape = SubResource("RectangleShape2D_lqb7u")
+
+[node name="PlateB1" type="Area2D" parent="Pressureplates" unique_id=1970950236 groups=["TopGuns"]]
+position = Vector2(-161, 8)
+script = ExtResource("18_k73cj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateB1" unique_id=901433546]
+shape = SubResource("RectangleShape2D_lqb7u")
+
+[node name="PlateB2" type="Area2D" parent="Pressureplates" unique_id=1487067648 groups=["TopMidGuns"]]
+position = Vector2(-161, 52)
+script = ExtResource("18_k73cj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateB2" unique_id=1481757319]
+shape = SubResource("RectangleShape2D_lqb7u")
+
+[node name="PlateB3" type="Area2D" parent="Pressureplates" unique_id=759123934 groups=["LowMidGuns"]]
+position = Vector2(-161, 96)
+script = ExtResource("18_k73cj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateB3" unique_id=1223350246]
+shape = SubResource("RectangleShape2D_lqb7u")
+
+[node name="PlateC1" type="Area2D" parent="Pressureplates" unique_id=414735005 groups=["TopGuns"]]
+position = Vector2(-113, 8)
+script = ExtResource("18_k73cj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateC1" unique_id=289353786]
+shape = SubResource("RectangleShape2D_lqb7u")
+
+[node name="PlateC2" type="Area2D" parent="Pressureplates" unique_id=116325082 groups=["TopMidGuns"]]
+position = Vector2(-113, 52)
+script = ExtResource("18_k73cj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateC2" unique_id=276102397]
+shape = SubResource("RectangleShape2D_lqb7u")
+
+[node name="PlateC3" type="Area2D" parent="Pressureplates" unique_id=1451257742 groups=["LowMidGuns"]]
+position = Vector2(-113, 96)
+script = ExtResource("18_k73cj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateC3" unique_id=884542458]
+shape = SubResource("RectangleShape2D_lqb7u")
+
+[node name="PlateD1" type="Area2D" parent="Pressureplates" unique_id=1338975103 groups=["TopGuns"]]
+position = Vector2(-65, 8)
+script = ExtResource("18_k73cj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateD1" unique_id=271530106]
+shape = SubResource("RectangleShape2D_lqb7u")
+
+[node name="PlateD2" type="Area2D" parent="Pressureplates" unique_id=958117049 groups=["TopMidGuns"]]
+position = Vector2(-65, 52)
+script = ExtResource("18_k73cj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateD2" unique_id=124714018]
+shape = SubResource("RectangleShape2D_lqb7u")
+
+[node name="PlateD3" type="Area2D" parent="Pressureplates" unique_id=1666536684 groups=["LowMidGuns"]]
+position = Vector2(-65, 96)
+script = ExtResource("18_k73cj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateD3" unique_id=1071877]
+shape = SubResource("RectangleShape2D_lqb7u")
+
+[node name="PlateD4" type="Area2D" parent="Pressureplates" unique_id=1963415086 groups=["BottomGuns"]]
+position = Vector2(-65, 140)
+script = ExtResource("18_k73cj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateD4" unique_id=1076460035]
 shape = SubResource("RectangleShape2D_lqb7u")
 
 [connection signal="fired" from="Main Cannons/CannonHead" to="SmallCannons/SmallCannonHead" method="_on_cannon_head_fired"]
 [connection signal="fired" from="Main Cannons/CannonHead2" to="SmallCannons/SmallCannonHead2" method="_on_cannon_head_fired"]
 [connection signal="fired" from="Main Cannons/CannonHead3" to="SmallCannons/SmallCannonHead3" method="_on_cannon_head_fired"]
 [connection signal="fired" from="Main Cannons/CannonHead4" to="SmallCannons/SmallCannonHead4" method="_on_cannon_head_fired"]
-[connection signal="fullyLoaded" from="CannonPillars/CannonPillar" to="Main Cannons/CannonHead" method="_on_cannon_pillar_fully_loaded"]
-[connection signal="fullyLoaded" from="CannonPillars/CannonPillar2" to="Main Cannons/CannonHead2" method="_on_cannon_pillar_fully_loaded"]
-[connection signal="fullyLoaded" from="CannonPillars/CannonPillar3" to="Main Cannons/CannonHead3" method="_on_cannon_pillar_fully_loaded"]
-[connection signal="fullyLoaded" from="CannonPillars/CannonPillar4" to="Main Cannons/CannonHead4" method="_on_cannon_pillar_fully_loaded"]
+[connection signal="fullyLoaded" from="CannonPillars/CannonPillarA" to="Main Cannons/CannonHead" method="_on_cannon_pillar_fully_loaded"]
+[connection signal="fullyLoaded" from="CannonPillars/CannonPillarB" to="Main Cannons/CannonHead2" method="_on_cannon_pillar_fully_loaded"]
+[connection signal="fullyLoaded" from="CannonPillars/CannonPillarC" to="Main Cannons/CannonHead3" method="_on_cannon_pillar_fully_loaded"]
+[connection signal="fullyLoaded" from="CannonPillars/CannonPillarD" to="Main Cannons/CannonHead4" method="_on_cannon_pillar_fully_loaded"]
+[connection signal="plate_stepped_on" from="Pressureplates/PlateA1" to="CannonPillars/CannonPillarA" method="_on_plate_stepped_on"]
+[connection signal="plate_stepped_on" from="Pressureplates/PlateA2" to="CannonPillars/CannonPillarA" method="_on_plate_stepped_on"]
+[connection signal="plate_stepped_on" from="Pressureplates/PlateA3" to="CannonPillars/CannonPillarA" method="_on_plate_stepped_on"]
+[connection signal="plate_stepped_on" from="Pressureplates/PlateA4" to="CannonPillars/CannonPillarA" method="_on_plate_stepped_on"]
+[connection signal="plate_stepped_on" from="Pressureplates/PlateB1" to="CannonPillars/CannonPillarB" method="_on_plate_stepped_on"]
+[connection signal="plate_stepped_on" from="Pressureplates/PlateB2" to="CannonPillars/CannonPillarB" method="_on_plate_stepped_on"]
+[connection signal="plate_stepped_on" from="Pressureplates/PlateB3" to="CannonPillars/CannonPillarB" method="_on_plate_stepped_on"]
+[connection signal="plate_stepped_on" from="Pressureplates/PlateC1" to="CannonPillars/CannonPillarC" method="_on_plate_stepped_on"]
+[connection signal="plate_stepped_on" from="Pressureplates/PlateC2" to="CannonPillars/CannonPillarC" method="_on_plate_stepped_on"]
+[connection signal="plate_stepped_on" from="Pressureplates/PlateC3" to="CannonPillars/CannonPillarC" method="_on_plate_stepped_on"]
+[connection signal="plate_stepped_on" from="Pressureplates/PlateD1" to="CannonPillars/CannonPillarD" method="_on_plate_stepped_on"]
+[connection signal="plate_stepped_on" from="Pressureplates/PlateD2" to="CannonPillars/CannonPillarD" method="_on_plate_stepped_on"]
+[connection signal="plate_stepped_on" from="Pressureplates/PlateD3" to="CannonPillars/CannonPillarD" method="_on_plate_stepped_on"]
+[connection signal="plate_stepped_on" from="Pressureplates/PlateD4" to="CannonPillars/CannonPillarD" method="_on_plate_stepped_on"]

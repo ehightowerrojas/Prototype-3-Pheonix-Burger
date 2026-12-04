@@ -42,3 +42,7 @@ func onBodyEntered(body: Node2D) -> void:
 func onBodyExited(body: Node2D) -> void:
 	if body.has_method("exitLadder"):
 		body.exitLadder(self)
+
+
+func _on_plate_stepped_on(plate: Variant) -> void:
+	pass # Replace with function body.
