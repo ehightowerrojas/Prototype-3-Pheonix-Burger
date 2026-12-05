@@ -11,15 +11,68 @@ extends CharacterBody2D
 @export var airAcceleration := 1100.0
 @export var airFriction := 500.0
 
-#@export_group("Gravity")
-#@export var gravity := 980.0           ## px/s²
-#@export var maxFallSpeed := 650.0
+@export var lives := 3
+var flash_tween: Tween
+var invincible: bool = false;
+
 
 @export_group("Input")
 @export var leftAction: StringName = &"MoveLeft"
 @export var rightAction: StringName = &"MoveRight"
 @export var upAction: StringName = &"MoveUp"
 @export var downAction: StringName = &"MoveDown"
+
+func _process(delta: float) -> void:
+	print(invincible)
+
+func lose_life() -> void:
+	if (!invincible):
+		print("losing a life")
+		visible = false
+		lives -= 1
+		if (lives < 1):
+			lose_game();
+		else:
+			print("thanosing enemies")
+			var enemy_list = get_tree().get_nodes_in_group("aliens")
+			enemy_list.shuffle()
+			var half_count = enemy_list.size() / 2
+		
+			for i in range(half_count):
+				enemy_list[i].queue_free()
+			enemy_list = get_tree().get_nodes_in_group("aliens")
+			for enemy in enemy_list:
+				if enemy.global_position.y > 200:
+					enemy.queue_free()
+			respawn()
+	visible = true
+
+func respawn() -> void:
+	invincible = true
+	global_position = Vector2(124, 235)
+	
+	if flash_tween:
+		flash_tween.kill()
+	
+	flash_tween = create_tween()
+	flash_tween.set_loops(8)
+	
+	flash_tween.tween_callback($Chef.hide)
+	flash_tween.tween_interval(0.05)
+	flash_tween.tween_callback($Chef.show)
+	flash_tween.tween_interval(0.05)
+	print("no longer invincible")
+	invincible = false
+	
+
+func lose_game() -> void:
+	print("GAME HAS BEEN LOST")
+	queue_free()
+	
+	
+func win_game() -> void:
+	print("GAME HAS BEEN WON")
+	queue_free()
 
 
 func _physics_process(delta: float) -> void:

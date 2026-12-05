@@ -1,19 +1,30 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://belacmo2k6hbl"]
 
-[ext_resource type="Script" path="res://scripts/alien.gd" id="1_alien"]
-[ext_resource type="Texture2D" path="res://assets/Alien.png" id="2_alien"]
+[ext_resource type="Script" uid="uid://sacugkumxy3u" path="res://scripts/alien.gd" id="1_alien"]
+[ext_resource type="Texture2D" uid="uid://cevltejwlwfr4" path="res://assets/Alien.png" id="2_alien"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_alien"]
+size = Vector2(12, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p1f1a"]
 size = Vector2(16, 16)
 
-[node name="Alien" type="CharacterBody2D"]
+[node name="Alien" type="CharacterBody2D" unique_id=316584344]
 collision_layer = 2
 script = ExtResource("1_alien")
+metadata/_edit_group_ = true
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1172014295]
 z_index = 11
 scale = Vector2(2, 2)
 texture = ExtResource("2_alien")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1308135689]
 shape = SubResource("RectangleShape2D_alien")
+
+[node name="AttackingHitbox" type="Area2D" parent="." unique_id=1757235739]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="AttackingHitbox" unique_id=891161349]
+shape = SubResource("RectangleShape2D_p1f1a")
+
+[connection signal="body_entered" from="AttackingHitbox" to="." method="_on_attacking_hitbox_body_entered"]

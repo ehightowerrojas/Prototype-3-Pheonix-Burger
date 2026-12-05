@@ -28,7 +28,7 @@ size = Vector2(188, 6)
 size = Vector2(72, 22)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1x1m1"]
-size = Vector2(38, 21.875)
+size = Vector2(38, 22)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5tqrp"]
 size = Vector2(80, 22)
@@ -258,8 +258,9 @@ region_rect = Rect2(0, 0, 50, 90)
 script = ExtResource("13_ta5nu")
 
 [node name="Chef Player" type="CharacterBody2D" parent="." unique_id=1942207854 groups=["player"]]
-position = Vector2(100, 190)
+position = Vector2(124, 234.5)
 script = ExtResource("7_ir8iy")
+metadata/_edit_group_ = true
 
 [node name="Chef" type="Sprite2D" parent="Chef Player" unique_id=989322681]
 z_index = 11
@@ -286,11 +287,11 @@ position = Vector2(144, 129)
 shape = SubResource("RectangleShape2D_ycapl")
 
 [node name="MiddleFloorLeft" type="CollisionShape2D" parent="Floors" unique_id=964766418]
-position = Vector2(25, 84.9375)
+position = Vector2(25, 85)
 shape = SubResource("RectangleShape2D_1x1m1")
 
 [node name="MiddleFloorRight" type="CollisionShape2D" parent="Floors" unique_id=195713713]
-position = Vector2(175, 84.875)
+position = Vector2(175, 85)
 shape = SubResource("RectangleShape2D_1x1m1")
 
 [node name="MiddleFloorMiddle" type="CollisionShape2D" parent="Floors" unique_id=1708716884]

@@ -19,7 +19,6 @@ var walkTime := 0.0
 
 @onready var sprite: Sprite2D = $Sprite2D
 
-
 func _ready() -> void:
 	add_to_group("aliens")
 	direction = [-1.0, 1.0].pick_random()
@@ -66,3 +65,9 @@ func animate(delta: float) -> void:
 	else:
 		walkTime = 0.0
 		sprite.position.y = 0.0
+
+
+func _on_attacking_hitbox_body_entered(body: Node2D) -> void:
+	if body.is_in_group("player"):
+		body.lose_life()
+		queue_free() 
