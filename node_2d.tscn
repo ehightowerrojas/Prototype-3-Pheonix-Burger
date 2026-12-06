@@ -18,6 +18,9 @@
 [ext_resource type="Script" uid="uid://oxkrnwmm37p5" path="res://scripts/enemy_pod_launcher.gd" id="15_podlauncher"]
 [ext_resource type="Script" uid="uid://c6wj23vco181e" path="res://scripts/pressure_plates.gd" id="18_k73cj"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vao7y"]
+size = Vector2(15.5, 91.5)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rlr0d"]
 size = Vector2(12, 21)
 
@@ -227,6 +230,16 @@ hframes = 5
 region_enabled = true
 region_rect = Rect2(0, 0, 50, 90)
 script = ExtResource("13_ta5nu")
+lower_stage_chance = 0.75
+higher_stage_chance = 0.25
+
+[node name="CrushArea" type="Area2D" parent="CannonPillars/CannonPillarA" unique_id=1392587745]
+collision_layer = 2
+collision_mask = 7
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CannonPillars/CannonPillarA/CrushArea" unique_id=2013203504]
+position = Vector2(0.25, 0.25)
+shape = SubResource("RectangleShape2D_vao7y")
 
 [node name="CannonPillarB" type="Sprite2D" parent="CannonPillars" unique_id=2040975013]
 z_index = 9
@@ -237,6 +250,17 @@ region_enabled = true
 region_rect = Rect2(0, 0, 50, 90)
 script = ExtResource("13_ta5nu")
 starting_stage = 1
+lower_stage_chance = 0.75
+higher_stage_chance = 0.25
+possible_reset_stages = Array[int]([1, 2])
+
+[node name="CrushArea" type="Area2D" parent="CannonPillars/CannonPillarB" unique_id=1831523128]
+collision_layer = 2
+collision_mask = 7
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CannonPillars/CannonPillarB/CrushArea" unique_id=1804672027]
+position = Vector2(0.25, 0.25)
+shape = SubResource("RectangleShape2D_vao7y")
 
 [node name="CannonPillarC" type="Sprite2D" parent="CannonPillars" unique_id=229018456]
 z_index = 9
@@ -247,6 +271,17 @@ region_enabled = true
 region_rect = Rect2(0, 0, 50, 90)
 script = ExtResource("13_ta5nu")
 starting_stage = 1
+lower_stage_chance = 0.75
+higher_stage_chance = 0.25
+possible_reset_stages = Array[int]([1, 2])
+
+[node name="CrushArea" type="Area2D" parent="CannonPillars/CannonPillarC" unique_id=645629140]
+collision_layer = 2
+collision_mask = 7
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CannonPillars/CannonPillarC/CrushArea" unique_id=1860845944]
+position = Vector2(0.25, 0.25)
+shape = SubResource("RectangleShape2D_vao7y")
 
 [node name="CannonPillarD" type="Sprite2D" parent="CannonPillars" unique_id=1509276028]
 z_index = 9
@@ -256,6 +291,16 @@ hframes = 5
 region_enabled = true
 region_rect = Rect2(0, 0, 50, 90)
 script = ExtResource("13_ta5nu")
+lower_stage_chance = 0.75
+higher_stage_chance = 0.25
+
+[node name="CrushArea" type="Area2D" parent="CannonPillars/CannonPillarD" unique_id=779807095]
+collision_layer = 2
+collision_mask = 7
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CannonPillars/CannonPillarD/CrushArea" unique_id=594885284]
+position = Vector2(0.25, 0.25)
+shape = SubResource("RectangleShape2D_vao7y")
 
 [node name="Chef Player" type="CharacterBody2D" parent="." unique_id=1942207854 groups=["player"]]
 position = Vector2(124, 234.5)
