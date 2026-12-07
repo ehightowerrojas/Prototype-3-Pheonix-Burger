@@ -23,13 +23,13 @@ func _process(delta: float) -> void:
 	elif (position.y > STARTINGPOS):
 		position.y -= RESETSPEED;
 
-func _input(event):
-	if (!firingCannon && position.y <= STARTINGPOS):
-		if (Input.is_action_pressed("DemoFire")):
-			spawn_BigShot()
-			fired.emit()
-			if (cooldown <= 0 && !firingCannon):
-				firingCannon = true;
+#func _input(event):
+	#if (!firingCannon && position.y <= STARTINGPOS):
+		#if (Input.is_action_pressed("DemoFire")):
+			#spawn_BigShot()
+			#fired.emit()
+			#if (cooldown <= 0 && !firingCannon):
+				#firingCannon = true;
 				
 func spawn_BigShot() -> void:
 	var instance = BIGBOLT.instantiate()

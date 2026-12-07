@@ -22,6 +22,7 @@
 [ext_resource type="Texture2D" uid="uid://qbi214s4p8ji" path="res://assets/EnemyShipSide.png" id="20_6ocxv"]
 [ext_resource type="Script" uid="uid://cw556ff2sslt" path="res://scripts/enemy_ship_module.gd" id="21_6r0o2"]
 [ext_resource type="Texture2D" uid="uid://duk520e2nm5r4" path="res://assets/EnemyMidShip.png" id="22_4urfc"]
+[ext_resource type="Script" uid="uid://u5th80o0so42" path="res://scenes/end_screen.gd" id="23_ey6mn"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vao7y"]
 size = Vector2(15.5, 91.5)
@@ -521,6 +522,29 @@ texture = ExtResource("22_4urfc")
 hframes = 5
 script = ExtResource("21_6r0o2")
 
+[node name="EndScreen" type="ColorRect" parent="." unique_id=2001778173]
+z_index = 1000
+offset_left = -263.0
+offset_top = -167.0
+offset_right = 684.0
+offset_bottom = 395.0
+color = Color(1, 1, 1, 0)
+script = ExtResource("23_ey6mn")
+
+[node name="EndGameText" type="Label" parent="EndScreen" unique_id=931611229]
+visible = false
+layout_mode = 0
+offset_left = 265.0
+offset_top = 169.0
+offset_right = 664.0
+offset_bottom = 418.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 50
+text = "YOU WIN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [connection signal="fired" from="Main Cannons/CannonHead" to="SmallCannons/SmallCannonHead" method="_on_cannon_head_fired"]
 [connection signal="fired" from="Main Cannons/CannonHead2" to="SmallCannons/SmallCannonHead2" method="_on_cannon_head_fired"]
 [connection signal="fired" from="Main Cannons/CannonHead3" to="SmallCannons/SmallCannonHead3" method="_on_cannon_head_fired"]
@@ -529,6 +553,8 @@ script = ExtResource("21_6r0o2")
 [connection signal="fullyLoaded" from="CannonPillars/CannonPillarB" to="Main Cannons/CannonHead2" method="_on_cannon_pillar_fully_loaded"]
 [connection signal="fullyLoaded" from="CannonPillars/CannonPillarC" to="Main Cannons/CannonHead3" method="_on_cannon_pillar_fully_loaded"]
 [connection signal="fullyLoaded" from="CannonPillars/CannonPillarD" to="Main Cannons/CannonHead4" method="_on_cannon_pillar_fully_loaded"]
+[connection signal="loseGame" from="Controls" to="EndScreen" method="_on_controls_lose_game"]
+[connection signal="winGame" from="Controls" to="EndScreen" method="_on_controls_win_game"]
 [connection signal="plate_stepped_on" from="Pressureplates/PlateA1" to="CannonPillars/CannonPillarA" method="_on_plate_stepped_on"]
 [connection signal="plate_stepped_on" from="Pressureplates/PlateA2" to="CannonPillars/CannonPillarA" method="_on_plate_stepped_on"]
 [connection signal="plate_stepped_on" from="Pressureplates/PlateA3" to="CannonPillars/CannonPillarA" method="_on_plate_stepped_on"]

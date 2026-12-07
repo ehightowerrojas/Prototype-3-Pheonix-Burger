@@ -22,12 +22,12 @@ func _ready() -> void:
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(_delta):
-	if Input.is_action_just_pressed("DemoReload"):
-		if current_stage < max_stages and not is_moving:
-			move_pillar()
-		elif (current_stage == max_stages and not is_moving):
-			reset_pillar()
+#func _process(_delta):
+	#if Input.is_action_just_pressed("DemoReload"):
+		#if current_stage < max_stages and not is_moving:
+			#move_pillar()
+		#elif (current_stage == max_stages and not is_moving):
+			#reset_pillar()
 			
 func move_pillar():
 	is_moving = true
