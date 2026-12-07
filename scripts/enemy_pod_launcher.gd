@@ -10,8 +10,8 @@ signal podLaunched(pod: AlienPod)
 signal podShotDown(lane: int)
 signal alienBoarded(alien: Alien)
 
-const alienPodScene := preload("res://AlienPod.tscn")
-const alienScene := preload("res://Alien.tscn")
+const alienPodScene := preload("res://scenes/AlienPod.tscn")
+const alienScene := preload("res://scenes/Alien.tscn")
 
 @export var enabled := true
 

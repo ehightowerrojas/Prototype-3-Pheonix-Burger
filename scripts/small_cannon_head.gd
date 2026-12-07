@@ -5,7 +5,7 @@ const FIRESPEED: int = 5;
 const RESETSPEED: int = 1;
 const STARTINGPOS: float = 202.0;
 const SHOOTMARGIN: float = 210.0;
-const SMALLBOLT = preload("res://smallBolt.tscn")
+const SMALLBOLT = preload("res://scenes/smallBolt.tscn")
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

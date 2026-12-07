@@ -6,7 +6,7 @@ const FIRESPEED: int = 10;
 const RESETSPEED: int = 1;
 const STARTINGPOS: float = 36.0;
 const SHOOTMARGIN: float = 50.0;
-const BIGBOLT = preload("res://BigBolt.tscn")
+const BIGBOLT = preload("res://scenes/BigBolt.tscn")
 signal fired(cannonData)
 
 # Called when the node enters the scene tree for the first time.

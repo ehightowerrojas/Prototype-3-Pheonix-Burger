@@ -1,27 +1,27 @@
 [gd_scene format=3 uid="uid://d3en63npp67s1"]
 
-[ext_resource type="Texture2D" uid="uid://dfib0leekbmgp" path="res://assets/ShipFrame.png" id="1_wtcfe"]
-[ext_resource type="Texture2D" uid="uid://67fx3co5ubf6" path="res://assets/SpaceLeft.png" id="2_epypp"]
-[ext_resource type="Texture2D" uid="uid://b4djbd7wfn5ol" path="res://assets/ShipBackground.png" id="3_0hol4"]
-[ext_resource type="Texture2D" uid="uid://dr8py8674jhex" path="res://assets/SpaceRight.png" id="4_0hol4"]
-[ext_resource type="Texture2D" uid="uid://ds6ld36ecpilk" path="res://assets/EnemySideShip.png" id="5_q6r6c"]
-[ext_resource type="Texture2D" uid="uid://b8g6wa60ojyxw" path="res://assets/chef.png" id="6_kdubu"]
-[ext_resource type="Texture2D" uid="uid://c8b80lc46kyt3" path="res://assets/CannonPillar.png" id="7_d21ai"]
-[ext_resource type="Script" uid="uid://d2akumwbk33ip" path="res://scripts/player.gd" id="7_ir8iy"]
-[ext_resource type="Texture2D" uid="uid://cr1yxcy584hgm" path="res://assets/CannonHead.png" id="8_ir8iy"]
-[ext_resource type="Script" uid="uid://b7saqonbjybyi" path="res://scripts/cannon_head.gd" id="8_x0ka3"]
-[ext_resource type="Texture2D" uid="uid://cn10qtxap5hwj" path="res://assets/smallCannonHead.png" id="9_hqns4"]
-[ext_resource type="Script" uid="uid://442may20gbo4" path="res://scripts/small_cannon_head.gd" id="10_0h7mo"]
-[ext_resource type="Texture2D" uid="uid://cjlc3liern4sy" path="res://assets/enemyCannon.png" id="11_d2bti"]
-[ext_resource type="Script" uid="uid://cslgw1q2ocu47" path="res://enemy_cannon.gd" id="11_ei405"]
-[ext_resource type="Script" uid="uid://b1xekb28p4roi" path="res://scripts/cannon_pillar.gd" id="13_ta5nu"]
-[ext_resource type="Texture2D" uid="uid://8cyesybn0nsb" path="res://assets/controls.png" id="14_nr8wp"]
-[ext_resource type="Script" uid="uid://oxkrnwmm37p5" path="res://scripts/enemy_pod_launcher.gd" id="15_podlauncher"]
-[ext_resource type="Script" uid="uid://hgj7myer4bms" path="res://controls.gd" id="16_k73cj"]
-[ext_resource type="Script" uid="uid://c6wj23vco181e" path="res://scripts/pressure_plates.gd" id="18_k73cj"]
-[ext_resource type="Texture2D" uid="uid://qbi214s4p8ji" path="res://assets/EnemyShipSide.png" id="19_fs4d3"]
-[ext_resource type="Texture2D" uid="uid://duk520e2nm5r4" path="res://assets/EnemyMidShip.png" id="20_7vxoj"]
-[ext_resource type="Script" uid="uid://cw556ff2sslt" path="res://enemy_ship_module.gd" id="20_ei405"]
+[ext_resource type="Texture2D" uid="uid://dfib0leekbmgp" path="res://assets/ShipFrame.png" id="1_kmyi7"]
+[ext_resource type="Texture2D" uid="uid://67fx3co5ubf6" path="res://assets/SpaceLeft.png" id="2_ey6mn"]
+[ext_resource type="Texture2D" uid="uid://b4djbd7wfn5ol" path="res://assets/ShipBackground.png" id="3_2sxpt"]
+[ext_resource type="Texture2D" uid="uid://dr8py8674jhex" path="res://assets/SpaceRight.png" id="4_pblkq"]
+[ext_resource type="Texture2D" uid="uid://ds6ld36ecpilk" path="res://assets/EnemySideShip.png" id="5_22dhx"]
+[ext_resource type="Texture2D" uid="uid://cr1yxcy584hgm" path="res://assets/CannonHead.png" id="6_diulx"]
+[ext_resource type="Script" uid="uid://b7saqonbjybyi" path="res://scripts/cannon_head.gd" id="7_nuk1v"]
+[ext_resource type="Texture2D" uid="uid://cn10qtxap5hwj" path="res://assets/smallCannonHead.png" id="8_l0qat"]
+[ext_resource type="Script" uid="uid://442may20gbo4" path="res://scripts/small_cannon_head.gd" id="9_wpu3o"]
+[ext_resource type="Texture2D" uid="uid://cjlc3liern4sy" path="res://assets/enemyCannon.png" id="10_g3arh"]
+[ext_resource type="Script" uid="uid://cslgw1q2ocu47" path="res://scripts/enemy_cannon.gd" id="11_unr0g"]
+[ext_resource type="Texture2D" uid="uid://c8b80lc46kyt3" path="res://assets/CannonPillar.png" id="12_jt3n0"]
+[ext_resource type="Script" uid="uid://b1xekb28p4roi" path="res://scripts/cannon_pillar.gd" id="13_7pfoh"]
+[ext_resource type="Script" uid="uid://d2akumwbk33ip" path="res://scripts/player.gd" id="14_mchk4"]
+[ext_resource type="Texture2D" uid="uid://b8g6wa60ojyxw" path="res://assets/chef.png" id="15_gmqbl"]
+[ext_resource type="Texture2D" uid="uid://8cyesybn0nsb" path="res://assets/controls.png" id="16_qkxkb"]
+[ext_resource type="Script" uid="uid://hgj7myer4bms" path="res://scripts/controls.gd" id="17_k8pa6"]
+[ext_resource type="Script" uid="uid://oxkrnwmm37p5" path="res://scripts/enemy_pod_launcher.gd" id="18_4bto7"]
+[ext_resource type="Script" uid="uid://c6wj23vco181e" path="res://scripts/pressure_plates.gd" id="19_r6ssr"]
+[ext_resource type="Texture2D" uid="uid://qbi214s4p8ji" path="res://assets/EnemyShipSide.png" id="20_6ocxv"]
+[ext_resource type="Script" uid="uid://cw556ff2sslt" path="res://scripts/enemy_ship_module.gd" id="21_6r0o2"]
+[ext_resource type="Texture2D" uid="uid://duk520e2nm5r4" path="res://assets/EnemyMidShip.png" id="22_4urfc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vao7y"]
 size = Vector2(15.5, 91.5)
@@ -120,29 +120,29 @@ offset_bottom = -250.0
 z_index = 11
 position = Vector2(100, 125)
 scale = Vector2(2, 2)
-texture = ExtResource("1_wtcfe")
+texture = ExtResource("1_kmyi7")
 
 [node name="SpaceLeft" type="Sprite2D" parent="Camera2D" unique_id=563516384]
 position = Vector2(100, 125)
 scale = Vector2(2, 2)
-texture = ExtResource("2_epypp")
+texture = ExtResource("2_ey6mn")
 
 [node name="ShipBackground" type="Sprite2D" parent="Camera2D" unique_id=915248390]
 z_index = 9
 position = Vector2(100, 125)
 scale = Vector2(2, 2)
-texture = ExtResource("3_0hol4")
+texture = ExtResource("3_2sxpt")
 
 [node name="SpaceRight" type="Sprite2D" parent="Camera2D" unique_id=1821957166]
 position = Vector2(300, 125)
 scale = Vector2(2, 2)
-texture = ExtResource("4_0hol4")
+texture = ExtResource("4_pblkq")
 
 [node name="EnemySideGoodShip" type="Sprite2D" parent="Camera2D" unique_id=1868399150]
 z_index = 15
 position = Vector2(300, 231)
 scale = Vector2(2, 2)
-texture = ExtResource("5_q6r6c")
+texture = ExtResource("5_22dhx")
 
 [node name="Main Cannons" type="Node2D" parent="." unique_id=30735209]
 
@@ -150,29 +150,29 @@ texture = ExtResource("5_q6r6c")
 z_index = 10
 position = Vector2(28, 36)
 scale = Vector2(2, 2)
-texture = ExtResource("8_ir8iy")
-script = ExtResource("8_x0ka3")
+texture = ExtResource("6_diulx")
+script = ExtResource("7_nuk1v")
 
 [node name="CannonHead2" type="Sprite2D" parent="Main Cannons" unique_id=284010776]
 z_index = 10
 position = Vector2(76, 36)
 scale = Vector2(2, 2)
-texture = ExtResource("8_ir8iy")
-script = ExtResource("8_x0ka3")
+texture = ExtResource("6_diulx")
+script = ExtResource("7_nuk1v")
 
 [node name="CannonHead3" type="Sprite2D" parent="Main Cannons" unique_id=1267046270]
 z_index = 10
 position = Vector2(124, 36)
 scale = Vector2(2, 2)
-texture = ExtResource("8_ir8iy")
-script = ExtResource("8_x0ka3")
+texture = ExtResource("6_diulx")
+script = ExtResource("7_nuk1v")
 
 [node name="CannonHead4" type="Sprite2D" parent="Main Cannons" unique_id=1044271956]
 z_index = 10
 position = Vector2(172, 36)
 scale = Vector2(2, 2)
-texture = ExtResource("8_ir8iy")
-script = ExtResource("8_x0ka3")
+texture = ExtResource("6_diulx")
+script = ExtResource("7_nuk1v")
 
 [node name="SmallCannons" type="Node2D" parent="." unique_id=163448748]
 
@@ -180,57 +180,57 @@ script = ExtResource("8_x0ka3")
 z_index = 9
 position = Vector2(272, 202)
 scale = Vector2(2, 2)
-texture = ExtResource("9_hqns4")
-script = ExtResource("10_0h7mo")
+texture = ExtResource("8_l0qat")
+script = ExtResource("9_wpu3o")
 
 [node name="SmallCannonHead2" type="Sprite2D" parent="SmallCannons" unique_id=549693817]
 z_index = 9
 position = Vector2(290, 202)
 scale = Vector2(2, 2)
-texture = ExtResource("9_hqns4")
-script = ExtResource("10_0h7mo")
+texture = ExtResource("8_l0qat")
+script = ExtResource("9_wpu3o")
 
 [node name="SmallCannonHead3" type="Sprite2D" parent="SmallCannons" unique_id=1083135654]
 z_index = 9
 position = Vector2(310, 202)
 scale = Vector2(2, 2)
-texture = ExtResource("9_hqns4")
-script = ExtResource("10_0h7mo")
+texture = ExtResource("8_l0qat")
+script = ExtResource("9_wpu3o")
 
 [node name="SmallCannonHead4" type="Sprite2D" parent="SmallCannons" unique_id=2135731109]
 z_index = 9
 position = Vector2(328, 202)
 scale = Vector2(2, 2)
-texture = ExtResource("9_hqns4")
-script = ExtResource("10_0h7mo")
+texture = ExtResource("8_l0qat")
+script = ExtResource("9_wpu3o")
 
 [node name="EnemyCannon" type="Sprite2D" parent="SmallCannons" unique_id=1993857214]
 position = Vector2(272, 26)
 scale = Vector2(2, 2)
-texture = ExtResource("11_d2bti")
+texture = ExtResource("10_g3arh")
 hframes = 2
-script = ExtResource("11_ei405")
+script = ExtResource("11_unr0g")
 
 [node name="EnemyCannon2" type="Sprite2D" parent="SmallCannons" unique_id=1088148426]
 position = Vector2(290, 34)
 scale = Vector2(2, 2)
-texture = ExtResource("11_d2bti")
+texture = ExtResource("10_g3arh")
 hframes = 2
-script = ExtResource("11_ei405")
+script = ExtResource("11_unr0g")
 
 [node name="EnemyCannon3" type="Sprite2D" parent="SmallCannons" unique_id=2007873387]
 position = Vector2(310, 34)
 scale = Vector2(2, 2)
-texture = ExtResource("11_d2bti")
+texture = ExtResource("10_g3arh")
 hframes = 2
-script = ExtResource("11_ei405")
+script = ExtResource("11_unr0g")
 
 [node name="EnemyCannon4" type="Sprite2D" parent="SmallCannons" unique_id=479958971]
 position = Vector2(328, 26)
 scale = Vector2(2, 2)
-texture = ExtResource("11_d2bti")
+texture = ExtResource("10_g3arh")
 hframes = 2
-script = ExtResource("11_ei405")
+script = ExtResource("11_unr0g")
 
 [node name="CannonPillars" type="Node2D" parent="." unique_id=1733566433]
 position = Vector2(28, 164)
@@ -238,11 +238,11 @@ scale = Vector2(2, 2)
 
 [node name="CannonPillarA" type="Sprite2D" parent="CannonPillars" unique_id=1751004995]
 z_index = 9
-texture = ExtResource("7_d21ai")
+texture = ExtResource("12_jt3n0")
 hframes = 5
 region_enabled = true
 region_rect = Rect2(0, 0, 50, 90)
-script = ExtResource("13_ta5nu")
+script = ExtResource("13_7pfoh")
 lower_stage_chance = 0.75
 higher_stage_chance = 0.25
 
@@ -257,11 +257,11 @@ shape = SubResource("RectangleShape2D_vao7y")
 [node name="CannonPillarB" type="Sprite2D" parent="CannonPillars" unique_id=2040975013]
 z_index = 9
 position = Vector2(24, -22)
-texture = ExtResource("7_d21ai")
+texture = ExtResource("12_jt3n0")
 hframes = 5
 region_enabled = true
 region_rect = Rect2(0, 0, 50, 90)
-script = ExtResource("13_ta5nu")
+script = ExtResource("13_7pfoh")
 starting_stage = 1
 lower_stage_chance = 0.75
 higher_stage_chance = 0.25
@@ -278,11 +278,11 @@ shape = SubResource("RectangleShape2D_vao7y")
 [node name="CannonPillarC" type="Sprite2D" parent="CannonPillars" unique_id=229018456]
 z_index = 9
 position = Vector2(48, -22)
-texture = ExtResource("7_d21ai")
+texture = ExtResource("12_jt3n0")
 hframes = 5
 region_enabled = true
 region_rect = Rect2(0, 0, 50, 90)
-script = ExtResource("13_ta5nu")
+script = ExtResource("13_7pfoh")
 starting_stage = 1
 lower_stage_chance = 0.75
 higher_stage_chance = 0.25
@@ -299,11 +299,11 @@ shape = SubResource("RectangleShape2D_vao7y")
 [node name="CannonPillarD" type="Sprite2D" parent="CannonPillars" unique_id=1509276028]
 z_index = 9
 position = Vector2(72, 0)
-texture = ExtResource("7_d21ai")
+texture = ExtResource("12_jt3n0")
 hframes = 5
 region_enabled = true
 region_rect = Rect2(0, 0, 50, 90)
-script = ExtResource("13_ta5nu")
+script = ExtResource("13_7pfoh")
 lower_stage_chance = 0.75
 higher_stage_chance = 0.25
 
@@ -317,7 +317,7 @@ shape = SubResource("RectangleShape2D_vao7y")
 
 [node name="Chef Player" type="CharacterBody2D" parent="." unique_id=1942207854 groups=["player"]]
 position = Vector2(124, 234.5)
-script = ExtResource("7_ir8iy")
+script = ExtResource("14_mchk4")
 maxSpeedX = 85.0
 maxSpeedY = 50.0
 metadata/_edit_group_ = true
@@ -325,7 +325,7 @@ metadata/_edit_group_ = true
 [node name="Chef" type="Sprite2D" parent="Chef Player" unique_id=989322681]
 z_index = 11
 scale = Vector2(2, 2)
-texture = ExtResource("6_kdubu")
+texture = ExtResource("15_gmqbl")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Chef Player" unique_id=1246441512]
 position = Vector2(0, -1.5)
@@ -379,112 +379,112 @@ shape = SubResource("RectangleShape2D_sj6lw")
 [node name="Controls" type="Sprite2D" parent="." unique_id=593028181]
 position = Vector2(-15, 126)
 scale = Vector2(2, 2)
-texture = ExtResource("14_nr8wp")
+texture = ExtResource("16_qkxkb")
 hframes = 4
 region_enabled = true
 region_rect = Rect2(0, 0, 40, 128)
-script = ExtResource("16_k73cj")
+script = ExtResource("17_k8pa6")
 
 [node name="EnemyPodLauncher" type="Node2D" parent="." unique_id=2023245358]
-script = ExtResource("15_podlauncher")
+script = ExtResource("18_4bto7")
 
 [node name="Pressureplates" type="Node2D" parent="." unique_id=2032504467]
 position = Vector2(237, 102)
 
 [node name="PlateA1" type="Area2D" parent="Pressureplates" unique_id=982251715 groups=["TopGuns"]]
 position = Vector2(-209, 8)
-script = ExtResource("18_k73cj")
+script = ExtResource("19_r6ssr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateA1" unique_id=195820972]
 shape = SubResource("RectangleShape2D_lqb7u")
 
 [node name="PlateA2" type="Area2D" parent="Pressureplates" unique_id=1657465350 groups=["TopMidGuns"]]
 position = Vector2(-209, 52)
-script = ExtResource("18_k73cj")
+script = ExtResource("19_r6ssr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateA2" unique_id=695926657]
 shape = SubResource("RectangleShape2D_lqb7u")
 
 [node name="PlateA3" type="Area2D" parent="Pressureplates" unique_id=508116734 groups=["LowMidGuns"]]
 position = Vector2(-209, 96)
-script = ExtResource("18_k73cj")
+script = ExtResource("19_r6ssr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateA3" unique_id=792832432]
 shape = SubResource("RectangleShape2D_lqb7u")
 
 [node name="PlateA4" type="Area2D" parent="Pressureplates" unique_id=1022565178 groups=["BottomGuns"]]
 position = Vector2(-209, 140)
-script = ExtResource("18_k73cj")
+script = ExtResource("19_r6ssr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateA4" unique_id=2079377092]
 shape = SubResource("RectangleShape2D_lqb7u")
 
 [node name="PlateB1" type="Area2D" parent="Pressureplates" unique_id=1970950236 groups=["TopGuns"]]
 position = Vector2(-161, 8)
-script = ExtResource("18_k73cj")
+script = ExtResource("19_r6ssr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateB1" unique_id=901433546]
 shape = SubResource("RectangleShape2D_lqb7u")
 
 [node name="PlateB2" type="Area2D" parent="Pressureplates" unique_id=1487067648 groups=["TopMidGuns"]]
 position = Vector2(-161, 52)
-script = ExtResource("18_k73cj")
+script = ExtResource("19_r6ssr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateB2" unique_id=1481757319]
 shape = SubResource("RectangleShape2D_lqb7u")
 
 [node name="PlateB3" type="Area2D" parent="Pressureplates" unique_id=759123934 groups=["LowMidGuns"]]
 position = Vector2(-161, 96)
-script = ExtResource("18_k73cj")
+script = ExtResource("19_r6ssr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateB3" unique_id=1223350246]
 shape = SubResource("RectangleShape2D_lqb7u")
 
 [node name="PlateC1" type="Area2D" parent="Pressureplates" unique_id=414735005 groups=["TopGuns"]]
 position = Vector2(-113, 8)
-script = ExtResource("18_k73cj")
+script = ExtResource("19_r6ssr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateC1" unique_id=289353786]
 shape = SubResource("RectangleShape2D_lqb7u")
 
 [node name="PlateC2" type="Area2D" parent="Pressureplates" unique_id=116325082 groups=["TopMidGuns"]]
 position = Vector2(-113, 52)
-script = ExtResource("18_k73cj")
+script = ExtResource("19_r6ssr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateC2" unique_id=276102397]
 shape = SubResource("RectangleShape2D_lqb7u")
 
 [node name="PlateC3" type="Area2D" parent="Pressureplates" unique_id=1451257742 groups=["LowMidGuns"]]
 position = Vector2(-113, 96)
-script = ExtResource("18_k73cj")
+script = ExtResource("19_r6ssr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateC3" unique_id=884542458]
 shape = SubResource("RectangleShape2D_lqb7u")
 
 [node name="PlateD1" type="Area2D" parent="Pressureplates" unique_id=1338975103 groups=["TopGuns"]]
 position = Vector2(-65, 8)
-script = ExtResource("18_k73cj")
+script = ExtResource("19_r6ssr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateD1" unique_id=271530106]
 shape = SubResource("RectangleShape2D_lqb7u")
 
 [node name="PlateD2" type="Area2D" parent="Pressureplates" unique_id=958117049 groups=["TopMidGuns"]]
 position = Vector2(-65, 52)
-script = ExtResource("18_k73cj")
+script = ExtResource("19_r6ssr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateD2" unique_id=124714018]
 shape = SubResource("RectangleShape2D_lqb7u")
 
 [node name="PlateD3" type="Area2D" parent="Pressureplates" unique_id=1666536684 groups=["LowMidGuns"]]
 position = Vector2(-65, 96)
-script = ExtResource("18_k73cj")
+script = ExtResource("19_r6ssr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateD3" unique_id=1071877]
 shape = SubResource("RectangleShape2D_lqb7u")
 
 [node name="PlateD4" type="Area2D" parent="Pressureplates" unique_id=1963415086 groups=["BottomGuns"]]
 position = Vector2(-65, 140)
-script = ExtResource("18_k73cj")
+script = ExtResource("19_r6ssr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateD4" unique_id=1076460035]
 shape = SubResource("RectangleShape2D_lqb7u")
@@ -496,30 +496,30 @@ position = Vector2(302, 4)
 [node name="OuterEnemyShipRight" type="Sprite2D" parent="EnemyShip" unique_id=699666583]
 position = Vector2(35, 14)
 scale = Vector2(2, 2)
-texture = ExtResource("19_fs4d3")
+texture = ExtResource("20_6ocxv")
 hframes = 5
-script = ExtResource("20_ei405")
+script = ExtResource("21_6r0o2")
 
 [node name="InnerEnemyShipRight" type="Sprite2D" parent="EnemyShip" unique_id=1609189476]
 position = Vector2(8, 17)
 scale = Vector2(2, 2)
-texture = ExtResource("20_7vxoj")
+texture = ExtResource("22_4urfc")
 hframes = 5
-script = ExtResource("20_ei405")
+script = ExtResource("21_6r0o2")
 
 [node name="OuterEnemyShipLeft" type="Sprite2D" parent="EnemyShip" unique_id=756306019]
 position = Vector2(-39, 14)
 scale = Vector2(-2, 2)
-texture = ExtResource("19_fs4d3")
+texture = ExtResource("20_6ocxv")
 hframes = 5
-script = ExtResource("20_ei405")
+script = ExtResource("21_6r0o2")
 
 [node name="InnerEnemyShipLeft" type="Sprite2D" parent="EnemyShip" unique_id=1251395667]
 position = Vector2(-12, 17)
 scale = Vector2(-2, 2)
-texture = ExtResource("20_7vxoj")
+texture = ExtResource("22_4urfc")
 hframes = 5
-script = ExtResource("20_ei405")
+script = ExtResource("21_6r0o2")
 
 [connection signal="fired" from="Main Cannons/CannonHead" to="SmallCannons/SmallCannonHead" method="_on_cannon_head_fired"]
 [connection signal="fired" from="Main Cannons/CannonHead2" to="SmallCannons/SmallCannonHead2" method="_on_cannon_head_fired"]
