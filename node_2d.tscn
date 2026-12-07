@@ -13,10 +13,15 @@
 [ext_resource type="Texture2D" uid="uid://cn10qtxap5hwj" path="res://assets/smallCannonHead.png" id="9_hqns4"]
 [ext_resource type="Script" uid="uid://442may20gbo4" path="res://scripts/small_cannon_head.gd" id="10_0h7mo"]
 [ext_resource type="Texture2D" uid="uid://cjlc3liern4sy" path="res://assets/enemyCannon.png" id="11_d2bti"]
+[ext_resource type="Script" uid="uid://cslgw1q2ocu47" path="res://enemy_cannon.gd" id="11_ei405"]
 [ext_resource type="Script" uid="uid://b1xekb28p4roi" path="res://scripts/cannon_pillar.gd" id="13_ta5nu"]
 [ext_resource type="Texture2D" uid="uid://8cyesybn0nsb" path="res://assets/controls.png" id="14_nr8wp"]
 [ext_resource type="Script" uid="uid://oxkrnwmm37p5" path="res://scripts/enemy_pod_launcher.gd" id="15_podlauncher"]
+[ext_resource type="Script" uid="uid://hgj7myer4bms" path="res://controls.gd" id="16_k73cj"]
 [ext_resource type="Script" uid="uid://c6wj23vco181e" path="res://scripts/pressure_plates.gd" id="18_k73cj"]
+[ext_resource type="Texture2D" uid="uid://qbi214s4p8ji" path="res://assets/EnemyShipSide.png" id="19_fs4d3"]
+[ext_resource type="Texture2D" uid="uid://duk520e2nm5r4" path="res://assets/EnemyMidShip.png" id="20_7vxoj"]
+[ext_resource type="Script" uid="uid://cw556ff2sslt" path="res://enemy_ship_module.gd" id="20_ei405"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vao7y"]
 size = Vector2(15.5, 91.5)
@@ -49,6 +54,39 @@ size = Vector2(6, 244)
 size = Vector2(28, 4.5)
 
 [node name="Game Scene" type="Node2D" unique_id=545342406]
+
+[node name="Control" type="Control" parent="." unique_id=215550828]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 400.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="background" type="ColorRect" parent="Control" unique_id=1376373230]
+z_index = -10
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.07762883, 0.07762881, 0.07762881, 1)
+
+[node name="divider" type="ColorRect" parent="Control" unique_id=257536046]
+custom_minimum_size = Vector2(4, 0)
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_right = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 1, 1)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1125816962]
 offset = Vector2(200, 125)
@@ -100,44 +138,11 @@ position = Vector2(300, 125)
 scale = Vector2(2, 2)
 texture = ExtResource("4_0hol4")
 
-[node name="EnemySideShip" type="Sprite2D" parent="Camera2D" unique_id=1868399150]
+[node name="EnemySideGoodShip" type="Sprite2D" parent="Camera2D" unique_id=1868399150]
 z_index = 15
-position = Vector2(300, 125)
+position = Vector2(300, 231)
 scale = Vector2(2, 2)
 texture = ExtResource("5_q6r6c")
-
-[node name="Control" type="Control" parent="." unique_id=215550828]
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_right = 400.0
-offset_bottom = 250.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="background" type="ColorRect" parent="Control" unique_id=1376373230]
-z_index = -10
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0.07762883, 0.07762881, 0.07762881, 1)
-
-[node name="divider" type="ColorRect" parent="Control" unique_id=257536046]
-custom_minimum_size = Vector2(4, 0)
-layout_mode = 1
-anchors_preset = 13
-anchor_left = 0.5
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -2.0
-offset_right = 2.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0, 0, 1, 1)
 
 [node name="Main Cannons" type="Node2D" parent="." unique_id=30735209]
 
@@ -200,24 +205,32 @@ texture = ExtResource("9_hqns4")
 script = ExtResource("10_0h7mo")
 
 [node name="EnemyCannon" type="Sprite2D" parent="SmallCannons" unique_id=1993857214]
-position = Vector2(272, 41)
+position = Vector2(272, 26)
 scale = Vector2(2, 2)
 texture = ExtResource("11_d2bti")
+hframes = 2
+script = ExtResource("11_ei405")
 
 [node name="EnemyCannon2" type="Sprite2D" parent="SmallCannons" unique_id=1088148426]
-position = Vector2(290, 49)
+position = Vector2(290, 34)
 scale = Vector2(2, 2)
 texture = ExtResource("11_d2bti")
+hframes = 2
+script = ExtResource("11_ei405")
 
 [node name="EnemyCannon3" type="Sprite2D" parent="SmallCannons" unique_id=2007873387]
-position = Vector2(310, 49)
+position = Vector2(310, 34)
 scale = Vector2(2, 2)
 texture = ExtResource("11_d2bti")
+hframes = 2
+script = ExtResource("11_ei405")
 
 [node name="EnemyCannon4" type="Sprite2D" parent="SmallCannons" unique_id=479958971]
-position = Vector2(328, 41)
+position = Vector2(328, 26)
 scale = Vector2(2, 2)
 texture = ExtResource("11_d2bti")
+hframes = 2
+script = ExtResource("11_ei405")
 
 [node name="CannonPillars" type="Node2D" parent="." unique_id=1733566433]
 position = Vector2(28, 164)
@@ -362,9 +375,13 @@ position = Vector2(3, 122)
 shape = SubResource("RectangleShape2D_sj6lw")
 
 [node name="Controls" type="Sprite2D" parent="." unique_id=593028181]
-position = Vector2(-14, 197)
+position = Vector2(-15, 126)
 scale = Vector2(2, 2)
 texture = ExtResource("14_nr8wp")
+hframes = 4
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 128)
+script = ExtResource("16_k73cj")
 
 [node name="EnemyPodLauncher" type="Node2D" parent="." unique_id=2023245358]
 script = ExtResource("15_podlauncher")
@@ -470,6 +487,38 @@ script = ExtResource("18_k73cj")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pressureplates/PlateD4" unique_id=1076460035]
 shape = SubResource("RectangleShape2D_lqb7u")
 
+[node name="EnemyShip" type="Node2D" parent="." unique_id=99888134]
+texture_filter = 1
+position = Vector2(302, 4)
+
+[node name="OuterEnemyShipRight" type="Sprite2D" parent="EnemyShip" unique_id=699666583]
+position = Vector2(35, 14)
+scale = Vector2(2, 2)
+texture = ExtResource("19_fs4d3")
+hframes = 5
+script = ExtResource("20_ei405")
+
+[node name="InnerEnemyShipRight" type="Sprite2D" parent="EnemyShip" unique_id=1609189476]
+position = Vector2(8, 17)
+scale = Vector2(2, 2)
+texture = ExtResource("20_7vxoj")
+hframes = 5
+script = ExtResource("20_ei405")
+
+[node name="OuterEnemyShipLeft" type="Sprite2D" parent="EnemyShip" unique_id=756306019]
+position = Vector2(-39, 14)
+scale = Vector2(-2, 2)
+texture = ExtResource("19_fs4d3")
+hframes = 5
+script = ExtResource("20_ei405")
+
+[node name="InnerEnemyShipLeft" type="Sprite2D" parent="EnemyShip" unique_id=1251395667]
+position = Vector2(-12, 17)
+scale = Vector2(-2, 2)
+texture = ExtResource("20_7vxoj")
+hframes = 5
+script = ExtResource("20_ei405")
+
 [connection signal="fired" from="Main Cannons/CannonHead" to="SmallCannons/SmallCannonHead" method="_on_cannon_head_fired"]
 [connection signal="fired" from="Main Cannons/CannonHead2" to="SmallCannons/SmallCannonHead2" method="_on_cannon_head_fired"]
 [connection signal="fired" from="Main Cannons/CannonHead3" to="SmallCannons/SmallCannonHead3" method="_on_cannon_head_fired"]
@@ -492,3 +541,11 @@ shape = SubResource("RectangleShape2D_lqb7u")
 [connection signal="plate_stepped_on" from="Pressureplates/PlateD2" to="CannonPillars/CannonPillarD" method="_on_plate_stepped_on"]
 [connection signal="plate_stepped_on" from="Pressureplates/PlateD3" to="CannonPillars/CannonPillarD" method="_on_plate_stepped_on"]
 [connection signal="plate_stepped_on" from="Pressureplates/PlateD4" to="CannonPillars/CannonPillarD" method="_on_plate_stepped_on"]
+[connection signal="destroyed" from="EnemyShip/OuterEnemyShipRight" to="SmallCannons/EnemyCannon4" method="_on_ship_module_destroyed"]
+[connection signal="destroyed" from="EnemyShip/OuterEnemyShipRight" to="Controls" method="_on_enemy_ship_module_destroyed"]
+[connection signal="destroyed" from="EnemyShip/InnerEnemyShipRight" to="SmallCannons/EnemyCannon3" method="_on_ship_module_destroyed"]
+[connection signal="destroyed" from="EnemyShip/InnerEnemyShipRight" to="Controls" method="_on_enemy_ship_module_destroyed"]
+[connection signal="destroyed" from="EnemyShip/OuterEnemyShipLeft" to="SmallCannons/EnemyCannon" method="_on_ship_module_destroyed"]
+[connection signal="destroyed" from="EnemyShip/OuterEnemyShipLeft" to="Controls" method="_on_enemy_ship_module_destroyed"]
+[connection signal="destroyed" from="EnemyShip/InnerEnemyShipLeft" to="SmallCannons/EnemyCannon2" method="_on_ship_module_destroyed"]
+[connection signal="destroyed" from="EnemyShip/InnerEnemyShipLeft" to="Controls" method="_on_enemy_ship_module_destroyed"]

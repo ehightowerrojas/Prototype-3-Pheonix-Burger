@@ -15,6 +15,7 @@ extends CharacterBody2D
 var flash_tween: Tween
 var invincible: bool = false;
 
+@onready var Controls = get_node("../Controls")
 
 @export_group("Input")
 @export var leftAction: StringName = &"MoveLeft"
@@ -22,14 +23,15 @@ var invincible: bool = false;
 @export var upAction: StringName = &"MoveUp"
 @export var downAction: StringName = &"MoveDown"
 
-func _process(delta: float) -> void:
-	print(invincible)
+#func _process(delta: float) -> void:
+	#print(invincible)
 
 func lose_life() -> void:
 	if (!invincible):
 		print("losing a life")
 		visible = false
 		lives -= 1
+		Controls.lose_life()
 		if (lives < 1):
 			lose_game();
 		else:

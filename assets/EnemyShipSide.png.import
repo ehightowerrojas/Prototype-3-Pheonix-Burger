@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://drgucwcsij4jb"
-path="res://.godot/imported/New Piskel.png-ceb04bbfa6194e168ecb51cd670f4662.ctex"
+uid="uid://qbi214s4p8ji"
+path="res://.godot/imported/EnemyShipSide.png-4158d5e40075a71b55587a3148b7471b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/New Piskel.png"
-dest_files=["res://.godot/imported/New Piskel.png-ceb04bbfa6194e168ecb51cd670f4662.ctex"]
+source_file="res://assets/EnemyShipSide.png"
+dest_files=["res://.godot/imported/EnemyShipSide.png-4158d5e40075a71b55587a3148b7471b.ctex"]
 
 [params]
 

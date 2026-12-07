@@ -30,3 +30,7 @@ func spawn_SmallShot() -> void:
 	instance.z_as_relative = false
 	instance.z_index = 8;
 	add_child(instance)
+
+
+func _on_ship_module_destroyed() -> void:
+	pass # Replace with function body.
