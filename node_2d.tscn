@@ -318,6 +318,8 @@ shape = SubResource("RectangleShape2D_vao7y")
 [node name="Chef Player" type="CharacterBody2D" parent="." unique_id=1942207854 groups=["player"]]
 position = Vector2(124, 234.5)
 script = ExtResource("7_ir8iy")
+maxSpeedX = 85.0
+maxSpeedY = 50.0
 metadata/_edit_group_ = true
 
 [node name="Chef" type="Sprite2D" parent="Chef Player" unique_id=989322681]

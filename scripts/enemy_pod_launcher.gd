@@ -45,11 +45,19 @@ const alienScene := preload("res://Alien.tscn")
 @export var podLandingY := 182.0     ## global y where a pod docks with the player's ship
 @export var aliensPerPod := 1
 
+@export_group("Alien Navigation")
+## Part of the ship interior the aliens can walk around in (global coords).
+@export var navArea := Rect2(0.0, 60.0, 200.0, 192.0)
+@export var navCellSize := 2.0       ## px; smaller = more precise around tight gaps
+@export var navMargin := 0.0         ## extra px of clearance from walls (the gaps between floors are only 14-16 px wide)
+
 var enemyCannons: Array[Node2D] = []
 var boardingPoints: Array[Node2D] = []
 var podsInFlight := {}       ## lane -> AlienPod
 var cannonRestY := {}        ## enemy cannon -> its resting y, for the recoil kick
 var launchTimer: Timer
+var navGrid: AStarGrid2D = null      ## built the first time an alien asks for a path
+var navFreeCells: Array[Vector2i] = []
 
 
 func _ready() -> void:
@@ -118,6 +126,7 @@ func onPodDocked(pod: AlienPod) -> void:
 
 func spawnAlien(x: float) -> Alien:
 	var alien: Alien = alienScene.instantiate()
+	alien.nav = self
 	alien.position = to_local(Vector2(x, boardingY))
 	add_child(alien)
 	alienBoarded.emit(alien)
@@ -135,3 +144,95 @@ func kickCannon(cannon: Node2D) -> void:
 	var restY: float = cannonRestY[cannon]
 	cannon.position.y = restY - 4.0
 	create_tween().tween_property(cannon, "position:y", restY, 0.35)
+
+
+# --- Alien navigation -------------------------------------------------------
+# A grid over the ship interior. A cell is walkable if an alien's body
+# (plus navMargin) centred there doesn't overlap any StaticBody2D, so paths
+# only go through gaps an alien actually fits through. Only static bodies
+# count, so the chef, the aliens and the Area2Ds don't block anything.
+
+
+## Builds the grid once. Call from _physics_process (it queries physics).
+func ensureNav(bodySize: Vector2) -> void:
+	if navGrid != null:
+		return
+
+	var cols := int(ceil(navArea.size.x / navCellSize))
+	var rows := int(ceil(navArea.size.y / navCellSize))
+	navGrid = AStarGrid2D.new()
+	navGrid.region = Rect2i(0, 0, cols, rows)
+	navGrid.cell_size = Vector2(navCellSize, navCellSize)
+	navGrid.offset = navArea.position + Vector2(navCellSize, navCellSize) / 2.0
+	navGrid.diagonal_mode = AStarGrid2D.DIAGONAL_MODE_NEVER
+	navGrid.default_compute_heuristic = AStarGrid2D.HEURISTIC_MANHATTAN
+	navGrid.default_estimate_heuristic = AStarGrid2D.HEURISTIC_MANHATTAN
+	navGrid.update()
+
+	var probe := RectangleShape2D.new()
+	# Shave a hair off so an alien exactly touching a wall still counts as fitting.
+	probe.size = bodySize + Vector2.ONE * (navMargin * 2.0 - 0.2)
+	var query := PhysicsShapeQueryParameters2D.new()
+	query.shape = probe
+	query.collision_mask = 1
+	query.collide_with_areas = false
+	query.collide_with_bodies = true
+	var space := get_world_2d().direct_space_state
+
+	navFreeCells.clear()
+	for y in rows:
+		for x in cols:
+			var cell := Vector2i(x, y)
+			query.transform = Transform2D(0.0, navGrid.get_point_position(cell))
+			var blocked := false
+			for hit in space.intersect_shape(query, 8):
+				if hit.collider is StaticBody2D:
+					blocked = true
+					break
+			navGrid.set_point_solid(cell, blocked)
+			if not blocked:
+				navFreeCells.append(cell)
+
+
+func randomNavPoint() -> Vector2:
+	if navFreeCells.is_empty():
+		return Vector2.ZERO
+	return navGrid.get_point_position(navFreeCells.pick_random())
+
+
+## 4-direction path from one point to another, trimmed down to just the
+## corners. Empty if either end isn't reachable.
+func findPath(fromPos: Vector2, toPos: Vector2) -> PackedVector2Array:
+	if navGrid == null:
+		return PackedVector2Array()
+	var fromCell := nearestFreeCell(fromPos)
+	var toCell := nearestFreeCell(toPos)
+	if fromCell.x < 0 or toCell.x < 0:
+		return PackedVector2Array()
+
+	var raw := navGrid.get_point_path(fromCell, toCell)
+	if raw.size() < 2:
+		return raw
+	var corners := PackedVector2Array([raw[0]])
+	for i in range(1, raw.size() - 1):
+		var into := (raw[i] - raw[i - 1]).sign()
+		var outOf := (raw[i + 1] - raw[i]).sign()
+		if into != outOf:
+			corners.append(raw[i])
+	corners.append(raw[raw.size() - 1])
+	return corners
+
+
+## Closest walkable cell to a point, searching outward a few cells.
+## Returns (-1, -1) if nothing walkable is nearby.
+func nearestFreeCell(pos: Vector2) -> Vector2i:
+	var base := Vector2i(((pos - navArea.position) / navCellSize).floor())
+	for radius in 8:
+		for dy in range(-radius, radius + 1):
+			for dx in range(-radius, radius + 1):
+				if maxi(absi(dx), absi(dy)) != radius:
+					continue
+				var cell := base + Vector2i(dx, dy)
+				if navGrid.is_in_boundsv(cell) and not navGrid.is_point_solid(cell):
+					return cell
+	return Vector2i(-1, -1)
